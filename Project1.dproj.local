@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/11/22 19:53:59.000.457,=C:\Users\keley\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/22 22:19:59.000.511,C:\Codigos\Estudos\Delphi\Banco\login.pas=C:\Users\keley\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2025/11/22 22:19:59.000.511,C:\Codigos\Estudos\Delphi\Banco\login.dfm=C:\Users\keley\OneDrive\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2025/11/22 22:20:21.000.777,C:\Codigos\Estudos\Delphi\Banco\Project1.dproj=C:\Users\keley\OneDrive\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2025/11/23 16:41:04.000.279,=C:\Codigos\Estudos\Delphi\Banco\Unit2.pas</Transaction>
+    <Transaction>2025/11/23 18:07:53.000.852,C:\Codigos\Estudos\Delphi\Banco\Unit2.pas=C:\Codigos\Estudos\Delphi\Banco\Acesso.pas</Transaction>
+    <Transaction>2025/11/23 18:07:53.000.853,C:\Codigos\Estudos\Delphi\Banco\Unit2.dfm=C:\Codigos\Estudos\Delphi\Banco\Acesso.dfm</Transaction>
+    <Transaction>2025/11/23 18:13:56.000.542,=C:\Codigos\Estudos\Delphi\Banco\Unit1.pas</Transaction>
+    <Transaction>2025/11/23 18:27:58.000.945,C:\Codigos\Estudos\Delphi\Banco\Unit1.dfm=C:\Codigos\Estudos\Delphi\Banco\Cadastro.dfm</Transaction>
+    <Transaction>2025/11/23 18:27:58.000.945,C:\Codigos\Estudos\Delphi\Banco\Unit1.pas=C:\Codigos\Estudos\Delphi\Banco\Cadastro.pas</Transaction>
+    <Transaction>2025/11/23 19:04:34.000.906,=C:\Codigos\Estudos\Delphi\Banco\Unit1.pas</Transaction>
+    <Transaction>2025/11/23 19:18:25.000.526,C:\Codigos\Estudos\Delphi\Banco\Unit1.pas=C:\Codigos\Estudos\Delphi\Banco\Deposito_Saque.pas</Transaction>
+    <Transaction>2025/11/23 19:18:25.000.526,C:\Codigos\Estudos\Delphi\Banco\Unit1.dfm=C:\Codigos\Estudos\Delphi\Banco\Deposito_Saque.dfm</Transaction>
+    <Transaction>2025/11/24 20:44:04.946,=C:\Codigos\Estudos\Delphi\Banco\Unit1.pas</Transaction>
+    <Transaction>2025/11/24 21:37:12.069,C:\Codigos\Estudos\Delphi\Banco\ContaBancaria.pas=C:\Codigos\Estudos\Delphi\Banco\Unit1.pas</Transaction>
+    <Transaction>2025/11/24 22:03:16.755,=C:\Codigos\Estudos\Delphi\Banco\Unit1.pas</Transaction>
+    <Transaction>2025/11/24 22:03:29.275,C:\Codigos\Estudos\Delphi\Banco\Global.pas=C:\Codigos\Estudos\Delphi\Banco\Unit1.pas</Transaction>
+  </Transactions>
+</BorlandProject>
